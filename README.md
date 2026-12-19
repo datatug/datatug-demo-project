@@ -195,7 +195,7 @@ needs it.
   `Orders.OrderID` in Northwind to `requests.order_id` in Shipping without a hand-written join.
   The demo's meanings extend shared concepts such as
   [`country`](https://github.com/meaninggraph/core).
-- **[SpecScore](https://specscore.md)** is the open Markdown format we write DataTug's specs in,
+- **[SpecScore](https://specscore.org)** is the open Markdown format we write DataTug's specs in,
   including the specification of this demo's story and its acceptance criteria.
 
 ## Scheduled Watch demonstration
